@@ -1,0 +1,51 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Thejus Vignesh | Challenge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="home" class="screen">
+  <h1>Choose Your Path</h1>
+  <button onclick="startCar()">🚗 THE ROAD</button>
+  <button onclick="startFlight()">✈️ THE SKY</button>
+</div>
+
+<div id="carGame" class="screen hidden">
+  <h2>HIGHWAY RUN</h2>
+  <p>⬆️ Accelerate | ⬇️ Brake | ⬅️ ➡️ Steer</p>
+  <p id="carStats">Speed: 0 | Distance: 0m</p>
+  <div class="game-area" id="road">
+    <div id="car">🚗</div>
+  </div>
+</div>
+
+<div id="flightGame" class="screen hidden">
+  <h2>PRECISION TAKEOFF</h2>
+  <p>⬆️ Accelerate | ⬇️ Slow down | ⬅️ ➡️ Steer</p>
+  <p id="flightStats">Speed: 0 | Altitude: 0 ft</p>
+  <div class="game-area" id="sky">
+    <div id="plane">✈️</div>
+  </div>
+</div>
+
+<div id="win" class="screen hidden">
+  <h1 class="bigWish">✨Happy Birthday Revanth✨</h1>
+
+  <p id="birthdayMsg" class="wishText">
+    Wherever the path takes you....You'll always be loved!
+  </p>
+
+  <p id="earphoneMsg" class="earphoneText" style="display:none;">
+    Kindly plug in your earphones 🎧
+  </p>
+</div>
+<!-- THIS LINE IS CRITICAL -->
+<audio id="voiceNote" src="birthday-voice.mp3"></audio>
+
+<script src="main.js"></script>
+
+</body>
+</html>
